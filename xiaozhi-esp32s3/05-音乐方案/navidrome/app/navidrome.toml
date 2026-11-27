@@ -1,0 +1,26 @@
+# =============================================================================
+# navidrome.toml —— 小智音乐服务器配置（便携版）
+# 文档：https://www.navidrome.org/docs/usage/configuration-options/
+# =============================================================================
+
+# 音乐库目录（把 MP3 放进这个文件夹，Navidrome 会自动扫描）
+MusicFolder = "C:/Users/Lenovo/Desktop/Cyrene桌宠移植小智/05-音乐方案/music"
+
+# 数据库/索引数据目录
+DataFolder = "C:/Users/Lenovo/Desktop/Cyrene桌宠移植小智/05-音乐方案/navidrome/data"
+
+# 缓存目录（封面、转码临时文件）
+CacheFolder = "C:/Users/Lenovo/Desktop/Cyrene桌宠移植小智/05-音乐方案/navidrome/cache"
+
+# 监听端口（Web UI 与 Subsonic API 共用）
+Port = 4533
+
+# 监听地址：0.0.0.0 允许局域网内的 ESP32 访问；仅本机可用 127.0.0.1
+Address = "0.0.0.0"
+
+# 日志级别
+LogLevel = "info"
+
+
+# 允许在界面里配置转码（默认 Subsonic API 已开启）
+EnableTranscodingConfig = true

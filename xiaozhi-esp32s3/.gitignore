@@ -1,0 +1,15 @@
+**/build/
+**/node_modules/
+**/__pycache__/
+*.pyc
+.env
+nvs*.bin
+qr_key.txt
+login_qr.png
+poll_result.txt
+poll_log.txt
+01-固件源代码/managed_components/*
+!01-固件源代码/managed_components/78__esp-ml307/
+!01-固件源代码/managed_components/78__esp-wifi-connect/
+!01-固件源代码/managed_components/chmorgan__esp-audio-player/
+!01-固件源代码/managed_components/espressif__esp_mmap_assets/

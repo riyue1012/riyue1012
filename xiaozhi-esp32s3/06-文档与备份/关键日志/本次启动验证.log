@@ -1,0 +1,55 @@
+﻿第一次启动
+rst:0x15 (USB_UART_CHIP_RESET),boot:0x23 (DOWNLOAD(USB/UART0))
+rst:0x15 (USB_UART_CHIP_RESET),boot:0x2b (SPI_FAST_FLASH_BOOT)
+I (116) app_init: ELF file SHA256:  33f5c414a...
+I (999) Application: STATE: starting
+I (1359) wifi_init: rx ba win: 6
+I (1359) wifi_init: accept mbox: 6
+I (1369) wifi_init: tcpip mbox: 32
+I (1369) wifi_init: udp mbox: 6
+I (1369) wifi_init: tcp mbox: 6
+I (1369) wifi_init: tcp tx win: 5760
+I (1379) wifi_init: tcp rx win: 5760
+I (1379) wifi_init: tcp mss: 1440
+I (1379) wifi_init: WiFi/LWIP prefer SPIRAM
+I (3959) wifi:state: init -> auth (0xb0)
+I (3969) wifi:state: auth -> assoc (0x0)
+I (3979) wifi:state: assoc -> run (0x10)
+I (4029) wifi:set rx beacon pti, rx_bcn_pti: 0, bcn_timeout: 25000, mt_pti: 0, mt_time: 10000
+I (5089) WifiStation: Got IP: 192.168.137.183
+I (5089) WifiStation: DNS: 192.168.137.1
+I (5119) Application: STATE: activating
+I (5119) Ota: Current version: 1.9.4
+I (6099) Ota: Current is the latest version
+I (6099) Ota: Running partition: ota_0
+I (6289) SystemInfo: SRAM internal: free=66619 min=39812 largest=31744
+I (6299) SystemInfo: PSRAM: free=6747736 min=6745020 largest=6684672
+I (6309) Application: STATE: idle
+
+第二次启动
+rst:0x15 (USB_UART_CHIP_RESET),boot:0x23 (DOWNLOAD(USB/UART0))
+rst:0x15 (USB_UART_CHIP_RESET),boot:0x2b (SPI_FAST_FLASH_BOOT)
+I (116) app_init: ELF file SHA256:  33f5c414a...
+I (999) Application: STATE: starting
+I (1359) wifi_init: rx ba win: 6
+I (1359) wifi_init: accept mbox: 6
+I (1369) wifi_init: tcpip mbox: 32
+I (1369) wifi_init: udp mbox: 6
+I (1369) wifi_init: tcp mbox: 6
+I (1369) wifi_init: tcp tx win: 5760
+I (1379) wifi_init: tcp rx win: 5760
+I (1379) wifi_init: tcp mss: 1440
+I (1379) wifi_init: WiFi/LWIP prefer SPIRAM
+I (3959) wifi:state: init -> auth (0xb0)
+I (3959) wifi:state: auth -> assoc (0x0)
+I (3969) wifi:state: assoc -> run (0x10)
+I (4019) wifi:set rx beacon pti, rx_bcn_pti: 0, bcn_timeout: 25000, mt_pti: 0, mt_time: 10000
+I (5059) WifiStation: Got IP: 192.168.137.183
+I (5059) WifiStation: DNS: 192.168.137.1
+I (5129) Application: STATE: activating
+I (5129) Ota: Current version: 1.9.4
+I (5569) Ota: Current is the latest version
+I (5579) Ota: Running partition: ota_0
+I (5739) SystemInfo: SRAM internal: free=66655 min=39812 largest=31744
+I (5759) SystemInfo: PSRAM: free=6748280 min=6744920 largest=6684672
+I (5759) Application: STATE: idle
